@@ -11,7 +11,7 @@ $ git checkout -b <branch_name>
    ```
 4. make commit.
    ```console
-   $ git commit -m "commit message"
+    git commit -m "commit message"
    ```
  5. push commit
  ```console
